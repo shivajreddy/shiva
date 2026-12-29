@@ -333,9 +333,7 @@ gh = <span class="q">'github'</span>
       <h3 id="win">Windows 10 and 11</h3>
       <div class="cmd">
         <p>Paste this into PowerShell, then press <kbd>Ctrl</kbd> <kbd>Esc</kbd></p><button type="button">Copy</button>
-        <pre><code>irm https://shiva.computer/apex/windows-x64.zip -OutFile $env:TEMP\apex.zip
-Expand-Archive $env:TEMP\apex.zip $env:LOCALAPPDATA\Programs\Apex -Force
-&amp; $env:LOCALAPPDATA\Programs\Apex\apex.exe</code></pre>
+        <pre><code>irm https://shiva.computer/apex/install.ps1 | iex</code></pre>
       </div>
       <ul class="files">
         <li><a href="/apex/windows-x64.zip">Archive for x64 (.zip)<kbd aria-hidden="true">↵</kbd><span>0.6 MB</span></a></li>
@@ -345,25 +343,23 @@ Expand-Archive $env:TEMP\apex.zip $env:LOCALAPPDATA\Programs\Apex -Force
       <h3 id="mac">macOS 11 or later</h3>
       <div class="cmd">
         <p>Paste this into Terminal, then press <kbd>⌥</kbd> <kbd>Space</kbd></p><button type="button">Copy</button>
-        <pre><code>curl -L https://shiva.computer/apex/macos.tar.gz | tar -xzC /Applications
-open /Applications/Apex.app</code></pre>
+        <pre><code>curl -fsSL https://shiva.computer/apex/install.sh | sh</code></pre>
       </div>
       <ul class="files">
         <li><a href="/apex/macos.tar.gz">Archive for Apple silicon and Intel (.tar.gz)<kbd aria-hidden="true">↵</kbd><span>1.4 MB</span></a></li>
       </ul>
-      <p class="fine">Apex is not signed by an Apple developer account, so macOS blocks it when a browser downloaded it. With the lines above it opens without questions.</p>
+      <p class="fine">Apex is not signed by an Apple developer account, so macOS blocks it when a browser downloaded it. With the line above it opens without questions.</p>
 
       <h3 id="linux">Linux on Wayland</h3>
       <div class="cmd">
         <p>Paste this into a terminal, then <a class="link" href="https://github.com/shivajreddy/apex/blob/main/docs/GUIDE.md#linux">bind a key to it</a></p><button type="button">Copy</button>
-        <pre><code>mkdir -p ~/.local/bin
-curl -L https://shiva.computer/apex/linux-x64.tar.gz | tar -xzC ~/.local/bin apex</code></pre>
+        <pre><code>curl -fsSL https://shiva.computer/apex/install.sh | sh</code></pre>
       </div>
       <ul class="files">
         <li><a href="/apex/linux-x64.tar.gz">Archive for x64 (.tar.gz)<kbd aria-hidden="true">↵</kbd><span>0.7 MB</span></a></li>
         <li><a href="/apex/linux-arm64.tar.gz">Archive for ARM (.tar.gz)<kbd aria-hidden="true">↵</kbd><span>0.6 MB</span></a></li>
       </ul>
-      <p class="fine">For Hyprland, Sway, KDE Plasma and others with <code>wlr-layer-shell</code>, which GNOME does not have. With Rust, <code>cargo install apex-launcher</code> builds it anywhere.</p>
+      <p class="fine">For Hyprland, Sway, KDE Plasma and others with <code>wlr-layer-shell</code>, which GNOME does not have. With Rust, <code>cargo install --git https://github.com/shivajreddy/apex</code> builds it anywhere.</p>
     </section>
   </main>
 </div>
