@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Apex: a small, fast launcher for Windows, macOS and Linux</title>
-<meta name="description" content="Press a key, type a few letters, press Enter. Apex opens apps, links, windows and scripts, and answers sums as you type. One native program of about 1 MB.">
+<meta name="description" content="Press a key, type a few letters, press Enter. Apex opens apps, links, windows and scripts, and answers sums as you type. One small native program.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#07090F">
 <link rel="canonical" href="https://shiva.computer/apex">
@@ -267,7 +267,7 @@ h2+h3{margin-top:36px}
         <div><dt>Aliases</dt><dd>Give anything a short name of your own, and typing it puts that first.</dd></div>
         <div><dt>Scripts</dt><dd>Point Apex at a folder, and every script in it is a command. Run one quietly, in a terminal or as an administrator.</dd></div>
         <div><dt>System</dt><dd>Lock, sleep, restart, shut down, log out or empty the trash. What closes or deletes something asks first.</dd></div>
-        <div><dt>Moving in</dt><dd>Quicklinks from Raycast work as they are written, arguments and all.</dd></div>
+        <div><dt>Moving in</dt><dd>Arguments in quicklinks are written as in Raycast, so yours copy straight over.</dd></div>
         <div><dt>Your colours</dt><dd>Follows the light or dark of your system, or takes a theme and font of your own.</dd></div>
       </dl>
     </section>
@@ -319,10 +319,10 @@ gh = <span class="q">'github'</span>
       <h2 id="native">Small, fast and private</h2>
       <p>Measured on every change. When one makes Apex slower than its budget, it <a class="link" href="https://github.com/shivajreddy/apex/actions/workflows/ci.yml">does not pass</a>.</p>
       <dl class="rows">
-        <div><dt>7 ms</dt><dd>From the key press to the window on Windows: less than one frame of a 60 Hz screen.</dd></div>
-        <div><dt>8 µs</dt><dd>What Apex needs to answer a letter you type, with 300 apps installed.</dd></div>
-        <div><dt>1 to 1.5 MB</dt><dd>The whole program, written in Rust and drawn by the system itself. There is no Electron and no web view.</dd></div>
-        <div><dt>8 MB</dt><dd>Of memory while it waits for you on Windows. It is 5 on Linux, and 20 on macOS.</dd></div>
+        <div><dt>8 ms</dt><dd>From the key press to the window on Windows: half a frame of a 60 Hz screen.</dd></div>
+        <div><dt>10 µs</dt><dd>What Apex needs to answer a letter you type, with 300 apps installed.</dd></div>
+        <div><dt>1 to 2 MB</dt><dd>The whole program, written in Rust and drawn by the system itself. There is no Electron and no web view.</dd></div>
+        <div><dt>10 MB</dt><dd>Of memory while it waits for you on Windows, once all of it was used. It is 6 on Linux, and 20 on macOS.</dd></div>
         <div><dt>No telemetry</dt><dd>And no account. Apex goes online for one thing, the icon of a website you made a quicklink to, and you can turn that off.</dd></div>
       </dl>
     </section>
